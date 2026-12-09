@@ -88,7 +88,7 @@ export const FAQSection: React.FC = () => {
           </div>
           <a
             href={`https://wa.me/${BRAND_INFO.phoneRaw}?text=${encodeURIComponent(
-              'Olá Luana! Tenho uma dúvida sobre os atendimentos no Espaço Zensorial.'
+              'Olá Luana! Tenho uma dúvida sobre os atendimentos.'
             )}`}
             target="_blank"
             rel="noopener noreferrer"

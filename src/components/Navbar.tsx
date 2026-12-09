@@ -185,7 +185,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking }) => {
 
               <a
                 href={`https://wa.me/${BRAND_INFO.phoneRaw}?text=${encodeURIComponent(
-                  'Olá Luana! Gostaria de informações sobre atendimento no Espaço Zensorial.'
+                  'Olá Luana! Gostaria de informações sobre atendimento presencial.'
                 )}`}
                 target="_blank"
                 rel="noopener noreferrer"

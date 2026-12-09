@@ -18,7 +18,7 @@ export const TestimonialsSection: React.FC = () => {
           </h2>
 
           <p className="text-base sm:text-lg text-[#A3B5AA] leading-relaxed">
-            Avaliações 5 estrelas verificadas no Google Meu Negócio de Luana Lopes — Espaço Zensorial no Rio de Janeiro.
+            Avaliações 5 estrelas verificadas no Google Meu Negócio de Luana Lopes no Rio de Janeiro.
           </p>
 
           {/* Google Summary Badge */}
@@ -152,7 +152,7 @@ export const TestimonialsSection: React.FC = () => {
             </div>
           </div>
           <div className="text-xs font-semibold uppercase tracking-wider text-[#D4AF37] px-4 py-2 rounded-full border border-[#D4AF37]/30 bg-[#121B16]">
-            Espaço Zensorial
+            Luana Lopes
           </div>
         </div>
 

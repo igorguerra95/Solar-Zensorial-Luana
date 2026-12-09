@@ -6,7 +6,7 @@ export const FloatingWhatsApp: React.FC = () => {
   const [showTooltip, setShowTooltip] = useState(true);
 
   const whatsappUrl = `https://wa.me/${BRAND_INFO.phoneRaw}?text=${encodeURIComponent(
-    'Olá Luana! Gostaria de informações para agendar um atendimento no Espaço Zensorial.'
+    'Olá Luana! Gostaria de informações para agendar um atendimento.'
   )}`;
 
   return (
@@ -21,7 +21,7 @@ export const FloatingWhatsApp: React.FC = () => {
         <div className="hidden sm:flex items-center gap-2 p-3 rounded-2xl bg-[#16231B] border border-[#22C55E]/40 shadow-2xl text-xs text-[#FAF7EE] max-w-xs animate-in fade-in slide-in-from-bottom-2 duration-300">
           <div className="flex-1 leading-snug">
             <span className="font-semibold text-[#22C55E] block text-[11px] uppercase tracking-wider">
-              Espaço Zensorial
+              Luana Lopes
             </span>
             <span>Olá! Tem dúvidas ou quer agendar seu atendimento com Luana Lopes?</span>
           </div>

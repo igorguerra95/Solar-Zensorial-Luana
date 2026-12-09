@@ -31,7 +31,7 @@ export const BookingSection: React.FC<BookingSectionProps> = ({ preselectedServi
 
   const generateWhatsAppMessage = () => {
     const lines = [
-      `Olá, Luana! Gostaria de agendar um atendimento no Espaço Zensorial.`,
+      `Olá, Luana! Gostaria de agendar um atendimento.`,
       ``,
       `*Atendimento Escolhido:* ${currentServiceObj.title}`,
       `*Foco Principal:* ${focusArea}`,
@@ -273,7 +273,7 @@ export const BookingSection: React.FC<BookingSectionProps> = ({ preselectedServi
                   Canais Oficiais de Atendimento
                 </span>
                 <h3 className="font-display font-bold text-2xl text-[#FAF7EE]">
-                  Espaço Zensorial
+                  Luana Lopes
                 </h3>
                 <p className="text-xs text-[#A3B5AA] leading-relaxed">
                   Ambiente harmonizado no Rio de Janeiro preparado para desacelerar o ritmo e acolher o seu bem-estar com total discrição e acolhimento exclusivo.
@@ -284,7 +284,7 @@ export const BookingSection: React.FC<BookingSectionProps> = ({ preselectedServi
                 {/* WhatsApp */}
                 <a
                   href={`https://wa.me/${BRAND_INFO.phoneRaw}?text=${encodeURIComponent(
-                    'Olá Luana! Gostaria de tirar dúvidas sobre o atendimento integrativo no Espaço Zensorial.'
+                    'Olá Luana! Gostaria de tirar dúvidas sobre o atendimento integrativo.'
                   )}`}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -305,7 +305,7 @@ export const BookingSection: React.FC<BookingSectionProps> = ({ preselectedServi
 
                 {/* Email */}
                 <a
-                  href={`mailto:${BRAND_INFO.email}?subject=Consulta%20Espa%C3%A7o%20Zensorial`}
+                  href={`mailto:${BRAND_INFO.email}?subject=Consulta%20Luana%20Lopes`}
                   className="flex items-center gap-3.5 p-4 rounded-2xl bg-[#121B16] border border-[#D4AF37]/20 hover:border-[#D4AF37] transition-all group"
                 >
                   <div className="p-2.5 rounded-xl bg-[#D4AF37]/15 text-[#D4AF37] group-hover:bg-[#D4AF37] group-hover:text-[#121B16] transition-colors">

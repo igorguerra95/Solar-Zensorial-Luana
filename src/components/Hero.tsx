@@ -28,7 +28,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenBooking, onExploreMethod }) =>
 
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-medium bg-[#1A2A21] border border-[#22C55E]/20 text-[#A3B5AA]">
             <span className="w-2 h-2 rounded-full bg-[#22C55E] animate-pulse" />
-            <span>Espaço Zensorial • Rio de Janeiro – RJ</span>
+            <span>Rio de Janeiro – RJ</span>
           </div>
         </div>
 
@@ -115,7 +115,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenBooking, onExploreMethod }) =>
                   <div className="absolute top-4 left-4 right-4 flex items-center justify-between">
                     <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#121B16]/85 backdrop-blur-md border border-[#D4AF37]/30 text-[11px] font-semibold text-[#FAF7EE] shadow-lg">
                       <Sparkles className="w-3.5 h-3.5 text-[#D4AF37]" />
-                      <span>Espaço Zensorial • RJ</span>
+                      <span>Rio de Janeiro – RJ</span>
                     </div>
 
                     <div className="px-2.5 py-1 rounded-full bg-[#16A34A]/80 backdrop-blur-md text-[10px] font-bold text-white uppercase tracking-wider">

@@ -14,7 +14,7 @@ export const BRAND_INFO = {
     { council: 'CRTH-BR', code: '02840/25' },
   ],
   awards: '4º Lugar no Campeonato Internacional de Massoterapia (2026)',
-  location: 'Rio de Janeiro – RJ (Espaço Zensorial)',
+  location: 'Rio de Janeiro – RJ',
   locationCity: 'Rio de Janeiro, RJ',
   phoneDisplay: '(21) 98447-0911',
   phoneRaw: '5521984470911',
@@ -165,7 +165,7 @@ export const TESTIMONIALS: Testimonial[] = [
     location: 'Rio de Janeiro – RJ',
     treatment: 'Massoterapia Integrativa: Alquimia das Raízes',
     quote:
-      'A Luana é uma profissional fora de série! O atendimento no Espaço Zensorial é impecável desde o primeiro minuto. A massoterapia com a alquimia das raízes aliviou dores intensas na cervical que me incomodavam há meses. Saí renovada, leve e sem dor alguma. Super recomendo!',
+      'A Luana é uma profissional fora de série! O atendimento é impecável desde o primeiro minuto. A massoterapia com a alquimia das raízes aliviou dores intensas na cervical que me incomodavam há meses. Saí renovada, leve e sem dor alguma. Super recomendo!',
     highlight: 'Alívio imediato da cervical e sensação de paz absoluta',
     stars: 5,
     source: 'Google Avaliações',
@@ -246,7 +246,7 @@ export const FAQS: FAQItem[] = [
     category: 'atendimento',
     question: 'Como são realizados os agendamentos e onde acontecem os atendimentos?',
     answer:
-      'Os atendimentos são presenciais, exclusivamente com hora marcada, em um ambiente preparado no Rio de Janeiro – RJ (Espaço Zensorial). Agendamentos e dúvidas são feitos diretamente pelo WhatsApp comercial (21) 98447-0911.',
+      'Os atendimentos são presenciais, exclusivamente com hora marcada, em um ambiente preparado no Rio de Janeiro – RJ. Agendamentos e dúvidas são feitos diretamente pelo WhatsApp comercial (21) 98447-0911.',
   },
 ];
 
