@@ -1,6 +1,5 @@
 import React, { useState, useEffect } from 'react';
 import { BRAND_INFO } from '../data/content';
-import { SolarLogo } from './SolarLogo';
 import { Menu, X, ArrowUpRight, ShieldCheck, Calendar, Phone } from 'lucide-react';
 
 interface NavbarProps {
@@ -48,12 +47,11 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking }) => {
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between">
-            {/* Logo and Brand Title */}
+            {/* Brand Title */}
             <a
               href="#inicio"
               className="flex items-center gap-3 group focus:outline-none focus:ring-2 focus:ring-[#D4AF37]/50 rounded-lg p-1"
             >
-              <SolarLogo size="md" className="group-hover:scale-105 transition-transform duration-500" />
               <div className="flex flex-col">
                 <span className="font-display font-bold text-lg sm:text-xl tracking-tight text-[#EFECE6] group-hover:text-[#FFF8E7] transition-colors flex items-center gap-1.5">
                   Luana Lopes
@@ -135,7 +133,6 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking }) => {
             <div>
               <div className="flex items-center justify-between pb-6 border-b border-[#D4AF37]/15">
                 <div className="flex items-center gap-2.5">
-                  <SolarLogo size="sm" />
                   <div>
                     <div className="font-display font-bold text-sm text-[#EFECE6]">
                       Luana Lopes

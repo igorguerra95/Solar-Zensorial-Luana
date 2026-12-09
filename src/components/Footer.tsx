@@ -1,6 +1,5 @@
 import React from 'react';
 import { BRAND_INFO } from '../data/content';
-import { SolarLogo } from './SolarLogo';
 import { Instagram, Mail, Phone, ShieldCheck, Heart, ArrowUp } from 'lucide-react';
 
 export const Footer: React.FC = () => {
@@ -18,13 +17,12 @@ export const Footer: React.FC = () => {
           {/* Col 1: Brand Info & Mission */}
           <div className="lg:col-span-5 space-y-4">
             <div className="flex items-center gap-3">
-              <SolarLogo size="lg" />
               <div>
                 <span className="font-display font-bold text-xl text-[#FAF7EE] tracking-tight block">
-                  Solar Zensorial
+                  {BRAND_INFO.professional}
                 </span>
                 <span className="text-xs text-[#D4AF37] font-medium tracking-wide">
-                  {BRAND_INFO.professional}
+                  {BRAND_INFO.locationCity}
                 </span>
               </div>
             </div>
@@ -121,7 +119,7 @@ export const Footer: React.FC = () => {
           </p>
 
           <p className="flex items-center gap-1 flex-shrink-0">
-            <span>© {new Date().getFullYear()} Solar Zensorial - Luana Lopes. Todos os direitos reservados.</span>
+            <span>© {new Date().getFullYear()} {BRAND_INFO.professional}. Todos os direitos reservados.</span>
           </p>
         </div>
       </div>

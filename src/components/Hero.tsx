@@ -1,6 +1,5 @@
 import React from 'react';
 import { BRAND_INFO, STATS } from '../data/content';
-import { SolarLogo } from './SolarLogo';
 import { ArrowUpRight, Award, Sparkles, Compass, ShieldCheck, HeartHandshake } from 'lucide-react';
 
 interface HeroProps {
@@ -54,8 +53,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenBooking, onExploreMethod }) =>
             </p>
 
             {/* Author Attribution Card */}
-            <div className="flex items-center gap-3.5 p-3 rounded-2xl bg-[#18261F]/70 border border-[#D4AF37]/20 max-w-xl backdrop-blur-sm">
-              <SolarLogo size="md" />
+            <div className="flex items-center gap-3.5 px-4 py-3 rounded-2xl bg-[#18261F]/70 border border-[#D4AF37]/20 max-w-xl backdrop-blur-sm">
               <div className="text-xs">
                 <div className="font-semibold text-[#FAF7EE] text-sm">
                   Por {BRAND_INFO.professional}

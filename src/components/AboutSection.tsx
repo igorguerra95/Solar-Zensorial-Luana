@@ -1,6 +1,5 @@
 import React from 'react';
 import { BRAND_INFO } from '../data/content';
-import { SolarLogo } from './SolarLogo';
 import { Award, Compass, ShieldCheck, Sparkles, BookOpen } from 'lucide-react';
 
 export const AboutSection: React.FC = () => {
